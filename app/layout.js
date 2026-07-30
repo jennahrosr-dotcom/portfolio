@@ -1,11 +1,11 @@
 import "./globals.css";
 
 export const metadata = {
-  title: "Endah Nurjannah | UI/UX Designer & Frontend Engineer",
+  title: "Endah Nurjannah | Software Engineer",
   description:
     "Portfolio of Endah Nurjannah Binti Roslan — UI/UX Designer transitioning into Software Engineering specializing in Next.js, React, Python automation, and user-centered design.",
   keywords: [
-    "Frontend Engineer",
+    "Software Engineer",
     "UI/UX Designer",
     "Next.js Portfolio",
     "Python Automation",

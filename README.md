@@ -3,7 +3,7 @@
 A modern, responsive, single-page portfolio website built with **Next.js 16 (App Router)** and **Tailwind CSS v4**.
 
 ## 📌 Project Overview
-This portfolio showcases my background as an Information Systems Engineering graduate, UI/UX designer, and frontend developer. It highlights key professional work experience, featured engineering projects, core technical skill sets, and contact details[cite: 1].
+This portfolio showcases my background as an Information Systems Engineering graduate, UI/UX designer, and software developer. It highlights key professional work experience, featured engineering projects, core technical skill sets, and contact details[cite: 1].
 
 ## 🛠️ Tech Stack & Technologies Used
 - **Framework:** Next.js 16 (App Router)

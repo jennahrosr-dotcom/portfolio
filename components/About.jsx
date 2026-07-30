@@ -52,7 +52,7 @@ export default function About() {
         {/* Bio Narrative */}
         <div className="max-w-4xl leading-relaxed text-slate-300 space-y-4 text-base sm:text-lg">
           <p>
-            I am an Information Systems Engineering graduate (CGPA 3.54) from Universiti Teknologi MARA (UiTM) Kampus Jasin. My work focuses on frontend engineering, UI/UX design, and enterprise software solutions.
+            I am an Information Systems Engineering graduate (CGPA 3.54) from Universiti Teknologi MARA (UiTM) Kampus Jasin. My work focuses on software engineering, UI/UX design, and enterprise software solutions.
           </p>
           <p>
             I enjoy bridging the gap between user-centered design and functional code—transforming complex technical requirements into intuitive, accessible user interfaces and automated workflow systems.

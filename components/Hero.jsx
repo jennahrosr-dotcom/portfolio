@@ -8,10 +8,10 @@ export default function Hero() {
         Endah Nurjannah Binti Roslan
       </h1>
       <h2 className="text-2xl sm:text-4xl font-semibold text-slate-400 mb-6">
-        UI/UX Designer & Frontend Developer
+        UI/UX Designer & Software Developer
       </h2>
       <p className="text-slate-400 max-w-2xl text-base sm:text-lg mb-8 leading-relaxed">
-        Information Systems Engineering graduate transitioning UI/UX design into robust frontend engineering. I build clean, user-centric web applications and automate complex enterprise workflows using Python, React, and Next.js.
+        Information Systems Engineering graduate transitioning UI/UX design into robust software engineering. I build clean, user-centric web applications and automate complex enterprise workflows using Python, React, and Next.js.
       </p>
       <div className="flex flex-wrap gap-4">
         <a

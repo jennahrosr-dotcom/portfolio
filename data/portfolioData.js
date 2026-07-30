@@ -77,7 +77,7 @@ export const technicalHighlights = [
 
 export const experienceData = [
   {
-    role: "UI/UX Designer & Frontend Developer",
+    role: "UI/UX Designer & Software Developer",
     company: "AppFuxion Consulting Sdn Bhd",
     period: "May 2026 - Present",
     highlights: [

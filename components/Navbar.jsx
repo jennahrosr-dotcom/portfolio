@@ -5,7 +5,7 @@ export default function Navbar() {
     <nav className="fixed top-0 left-0 w-full bg-slate-900/80 backdrop-blur-md z-50 border-b border-slate-800">
       <div className="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
         <a href="#" className="text-xl font-bold tracking-wider text-teal-400">
-          ENDAH.DEV
+          JANNAH.DEV
         </a>
         <div className="hidden md:flex space-x-8 text-sm font-medium text-slate-300">
           <a href="#about" className="hover:text-teal-400 transition-colors">About</a>
